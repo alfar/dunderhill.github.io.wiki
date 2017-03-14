@@ -19,6 +19,6 @@ The alphabet used in Dunderhill originated in Eashill.
 * [[Sole Peak]]
 
 # Bordering regions
-East: [[Sendorhill]]
-South: [[Willowhill]]
-Southeast: [[Sole Peak]]
+* East: [[Sendorhill]]
+* South: [[Willowhill]]
+* Southeast: [[Sole Peak]]
