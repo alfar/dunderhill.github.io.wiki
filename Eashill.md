@@ -5,9 +5,9 @@ The northwesternmost duchy, Eashill has seen little action related to the Esolan
 ~5.000 in [[Ea's Nest]]
 
 # People
-[[Duke Larten of Eashill]]
-[[Isera to Eashill]]
-[[Isila of Eashill]]
+* [[Duke Larten of Eashill]]
+* [[Isera to Eashill]]
+* [[Isila of Eashill]]
 
 # History
 The alphabet used in Dunderhill originated in Eashill.
