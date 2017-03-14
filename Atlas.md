@@ -21,4 +21,4 @@ The kingdom Dunderhill covers the entire island and consists of eleven duchies:
 * [[Hygenbogs]]
 
 + Map
-![Map](http://whee.dk/wp-content/map.jpg)
+!(http://whee.dk/wp-content/map.jpg)
