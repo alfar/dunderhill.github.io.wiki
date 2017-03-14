@@ -20,5 +20,5 @@ The kingdom Dunderhill covers the entire island and consists of eleven duchies:
 * [[The Yellow Mountains]]
 * [[Hygenbogs]]
 
-+ Map
-!(http://whee.dk/wp-content/map.jpg)
+# Map
+![Map](http://whee.dk/wp-content/map.jpg)
